@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/siemens/kas/master/kas/schema-kas.json
+
+header:
+  version: 14
+  includes:
+  - ci/base.yml
+  - ci/meta-arm.yml
+
+machine: sdx75-idp
+
+target:
+  - core-image-minimal
+
+local_conf_header:
+  ubi: |
+    MKUBIFS_ARGS = "-m 4096 -e 253952 -c 512"
+    UBINIZE_ARGS = "-m 4096 -p 262144"
