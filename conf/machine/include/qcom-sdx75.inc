@@ -12,6 +12,7 @@ MACHINE_ESSENTIAL_EXTRA_RRECOMMENDS += " \
     qrtr \
     rmtfs \
     tqftpserv \
+    firmware-qcom-sdx75-idp \
 "
 
 # UBI filesystem settings
